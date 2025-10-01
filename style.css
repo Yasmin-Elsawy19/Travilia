@@ -1,0 +1,85 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    outline:none;
+    border: none;
+
+    text-decoration: none;
+    list-style: none;
+    position: relative;
+    /* overflow: hidden; */
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+ 
+/* .data{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    top: 150px;
+    left: 450px;
+} */
+/* h2{
+    color: white;
+}
+.data p{
+    color: white;
+} */
+
+body{
+    /* min-height: 100svh; */
+    height: 100svh;
+    max-width:100svw ;
+}
+
+    /* min-height: 100svh; */
+    /* background-image: url(./Travilifa_files/WhatsApp\ Image\ 2025-05-07\ at\ 17.42.58_a3b1096b.jpg);
+    background-repeat:no-repeat ;
+    background-size: cover;
+} */
+/* .contain{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} */
+
+h1{
+    color: white;
+}
+
+.home{
+    background-image: url(./Travilifa_files/WhatsApp\ Image\ 2025-05-07\ at\ 17.42.58_a3b1096b.jpg);
+    background-repeat:no-repeat ;
+    background-size: cover;
+    min-height: 100svh;
+   
+}
+.card{
+    box-shadow: 0px 0px 10px gray;
+    /* width: 300px; */
+}
